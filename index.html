@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой проект</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin: 30px 0 15px 0;
+            font-size: 1.5em;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .code-block {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            border-left: 4px solid #667eea;
+        }
+        
+        .code-block code {
+            background: none;
+            padding: 0;
+            color: #333;
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            color: #666;
+        }
+        
+        .tree {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            border-left: 4px solid #28a745;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        .footer p {
+            color: #999;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Проект</h1>
+            <p>Добро пожаловать в мой проект!</p>
+        </div>
+        
+        <div class="content">
+            <h2>📋 Описание</h2>
+            <p>Краткое описание вашего проекта. Здесь вы можете рассказать о том, что делает ваш проект, какие проблемы он решает и почему он полезен.</p>
+            
+            <h2>⚙️ Установка</h2>
+            <div class="code-block">
+                <code>
+# Клонирование репозитория<br>
+git clone [URL_РЕПОЗИТОРИЯ]<br><br>
+
+# Переход в директорию проекта<br>
+cd [НАЗВАНИЕ_ПРОЕКТА]<br><br>
+
+# Установка зависимостей (если необходимо)<br>
+# npm install<br>
+# pip install -r requirements.txt
+                </code>
+            </div>
+            
+            <h2>🎯 Использование</h2>
+            <p>Инструкции по использованию вашего проекта. Опишите основные команды, примеры использования и любые важные моменты, которые нужно знать пользователям.</p>
+            
+            <h2>📋 Требования</h2>
+            <ul>
+                <li>Список системных требований</li>
+                <li>Версии используемых технологий</li>
+                <li>Минимальные версии программного обеспечения</li>
+                <li>Дополнительные зависимости</li>
+            </ul>
+            
+            <h2>📁 Структура проекта</h2>
+            <div class="tree">
+                <code>
+├── README.md<br>
+├── index.html<br>
+├── [другие файлы проекта]<br>
+├── src/<br>
+│   ├── components/<br>
+│   └── utils/<br>
+└── docs/
+                </code>
+            </div>
+            
+            <h2>🔧 Разработка</h2>
+            <p>Информация для разработчиков. Опишите, как настроить среду разработки, запустить тесты, внести изменения и внести вклад в проект.</p>
+            
+            <h2>📄 Лицензия</h2>
+            <p>Укажите лицензию вашего проекта. Это поможет другим разработчикам понять, могут ли они использовать, изменять или распространять ваш код.</p>
+            
+            <h2>📞 Контакты</h2>
+            <p>Ваши контактные данные. Включите способы связи для вопросов, предложений или сотрудничества.</p>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 Мой проект. Создано с ❤️</p>
+        </div>
+    </div>
+</body>
+</html>
